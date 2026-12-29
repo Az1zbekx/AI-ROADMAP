@@ -27,13 +27,10 @@ async def read_health():
 
 @app.post("/echo")
 async def post_echo(data: User):
-
-    data.name = 'Aziz'
-
     return {
         "message" : "User data",
         "status" : "ok",
-        "data" : data.name
+        "data" : data
     }
 
 if __name__ == "__main__":
